@@ -1,11 +1,11 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=cups-web
-PKG_VERSION:=0.2.30
+PKG_VERSION:=0.2.31
 PKG_RELEASE:=2
 PKG_SOURCE:=cups-web-linux-amd64
 PKG_SOURCE_URL:=https://github.com/waynesg/luci-app-cups-web/releases/download/openwrt-v$(PKG_VERSION)/
-PKG_HASH:=2b5a20b4f414c4acba35ee8dd4e66ba05cdb9425d8d7df7bd0e9a341b9820069
+PKG_HASH:=3fb5a2b8f23c8ffc57b86e0a96baa5e75ed27cca849ec20bc4a2e51fa68f0ca0
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_LICENSE:=MIT
 PKG_MAINTAINER:=WAYNE
